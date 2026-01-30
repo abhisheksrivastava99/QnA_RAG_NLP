@@ -1,0 +1,482 @@
+[
+  {
+    "id": "cfa_001",
+    "title": "Net Present Value (NPV)",
+    "text": "Net Present Value (NPV) is the difference between the present value of cash inflows and the present value of cash outflows over a period of time. NPV is used in capital budgeting and investment planning to analyze the profitability of a projected investment or project. The formula is: NPV = Σ [Cash Flow_t / (1+r)^t] - Initial Investment, where r is the discount rate and t is the time period. A positive NPV indicates that the projected earnings exceed the anticipated costs, making it a profitable investment. A negative NPV suggests the investment would result in a net loss. When comparing multiple projects, the one with the highest positive NPV should typically be chosen. The discount rate used is typically the company's weighted average cost of capital (WACC).",
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Budgeting",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_002",
+    "title": "Internal Rate of Return (IRR)",
+    "text": "Internal Rate of Return (IRR) is the discount rate that makes the net present value (NPV) of all cash flows equal to zero. IRR is used to evaluate the attractiveness of a project or investment. The IRR rule states that if the IRR exceeds the required rate of return (hurdle rate), the project should be accepted. IRR is calculated by solving: 0 = Σ [Cash Flow_t / (1+IRR)^t] - Initial Investment. Limitations of IRR include: multiple IRRs can exist for non-conventional cash flows, it assumes reinvestment at the IRR rate, and it may give conflicting rankings compared to NPV for mutually exclusive projects. Despite these limitations, IRR remains widely used because it expresses returns as a percentage, making it intuitive for comparison.",
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Budgeting",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_003",
+    "title": "Weighted Average Cost of Capital (WACC)",
+    "text": "Weighted Average Cost of Capital (WACC) represents a firm's overall cost of capital from all sources, including equity and debt, weighted by their respective proportions in the capital structure. The formula is: WACC = (E/V × Re) + (D/V × Rd × (1-Tc)), where E is market value of equity, D is market value of debt, V is total value (E+D), Re is cost of equity, Rd is cost of debt, and Tc is corporate tax rate. The tax adjustment (1-Tc) reflects the tax deductibility of interest payments. WACC is used as the discount rate for evaluating investment projects with similar risk to the firm's existing operations. A lower WACC indicates cheaper financing and typically leads to higher firm valuation.",
+    "topic": "Corporate Finance",
+    "subtopic": "Cost of Capital",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_004",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "text": "The Capital Asset Pricing Model (CAPM) describes the relationship between systematic risk and expected return for assets, particularly stocks. The formula is: Expected Return = Risk-Free Rate + Beta × (Market Return - Risk-Free Rate). The term (Market Return - Risk-Free Rate) is called the market risk premium. Beta measures the asset's sensitivity to market movements: a beta of 1 means the asset moves with the market, beta greater than 1 indicates higher volatility, and beta less than 1 indicates lower volatility. CAPM assumptions include: investors are rational and risk-averse, markets are efficient, all investors have the same time horizon, and there are no taxes or transaction costs. Despite its simplifying assumptions, CAPM is widely used for estimating cost of equity and evaluating portfolio performance.",
+    "topic": "Portfolio Management",
+    "subtopic": "Asset Pricing",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_005",
+    "title": "Sharpe Ratio",
+    "text": "The Sharpe Ratio measures risk-adjusted return by calculating excess return per unit of total risk (standard deviation). The formula is: Sharpe Ratio = (Portfolio Return - Risk-Free Rate) / Portfolio Standard Deviation. A higher Sharpe ratio indicates better risk-adjusted performance. For example, a Sharpe ratio of 1.0 means the portfolio earns 1% excess return for each 1% of volatility. Generally, a Sharpe ratio above 1.0 is considered good, above 2.0 is very good, and above 3.0 is excellent. The Sharpe ratio is useful for comparing portfolios with different risk levels but has limitations: it assumes returns are normally distributed, treats upside and downside volatility equally, and can be manipulated by smoothing returns.",
+    "topic": "Portfolio Management",
+    "subtopic": "Performance Measurement",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_006",
+    "title": "Time Value of Money",
+    "text": "Time Value of Money (TVM) is the concept that money available today is worth more than the same amount in the future due to its potential earning capacity. This core principle of finance holds that money can earn interest, so any amount of money is worth more the sooner it is received. The key TVM formulas are: Future Value (FV) = PV × (1+r)^n, and Present Value (PV) = FV / (1+r)^n, where r is the interest rate and n is the number of periods. TVM is fundamental to many financial calculations including loan amortization, bond valuation, retirement planning, and capital budgeting. Understanding TVM is essential for comparing cash flows occurring at different times.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Time Value of Money",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_007",
+    "title": "Compound Interest",
+    "text": "Compound interest is interest calculated on both the initial principal and the accumulated interest from previous periods. The formula for compound interest is: A = P(1 + r/n)^(nt), where A is the final amount, P is the principal, r is the annual interest rate, n is the number of compounding periods per year, and t is the number of years. The more frequently interest compounds, the greater the total return. Continuous compounding uses the formula: A = Pe^(rt). The Rule of 72 provides a quick estimate: divide 72 by the interest rate to find how many years it takes for money to double. For example, at 8% interest, money doubles in approximately 9 years (72/8=9).",
+    "topic": "Quantitative Methods",
+    "subtopic": "Time Value of Money",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_008",
+    "title": "Bond Valuation",
+    "text": "Bond valuation is the process of determining the fair price of a bond based on its expected future cash flows. A bond's value equals the present value of all future coupon payments plus the present value of the face value at maturity. The formula is: Bond Price = Σ[C/(1+r)^t] + F/(1+r)^n, where C is the coupon payment, r is the required yield (discount rate), F is the face value, and n is the number of periods to maturity. When market interest rates rise, bond prices fall (inverse relationship). A bond trading above face value is at a premium, below face value is at a discount, and at face value is at par. The yield to maturity (YTM) is the discount rate that equates the bond's price to the present value of its cash flows.",
+    "topic": "Fixed Income",
+    "subtopic": "Bond Valuation",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_009",
+    "title": "Duration",
+    "text": "Duration measures a bond's sensitivity to interest rate changes, expressed in years. Macaulay Duration is the weighted average time until a bond's cash flows are received. Modified Duration equals Macaulay Duration divided by (1 + yield/n), where n is the compounding frequency. Modified duration estimates the percentage change in bond price for a 1% change in yield: Percentage Price Change is approximately equal to negative Modified Duration multiplied by the change in yield. For example, a bond with modified duration of 5 years will decrease approximately 5% in price if yields increase by 1%. Longer maturity bonds have higher duration. Lower coupon bonds have higher duration than higher coupon bonds of the same maturity.",
+    "topic": "Fixed Income",
+    "subtopic": "Interest Rate Risk",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_010",
+    "title": "Convexity",
+    "text": "Convexity measures the curvature in the relationship between bond prices and yields, providing a second-order adjustment to duration. While duration assumes a linear price-yield relationship, convexity captures the actual curved relationship. The price change formula with convexity is: Percentage Price Change is approximately negative Duration times change in yield plus 0.5 times Convexity times the square of the change in yield. Higher convexity is desirable because it means the bond price increases more when yields fall and decreases less when yields rise. Bonds with higher convexity are more valuable, all else equal. Callable bonds have negative convexity at low yields because the issuer is likely to call the bond, limiting price appreciation.",
+    "topic": "Fixed Income",
+    "subtopic": "Interest Rate Risk",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_011",
+    "title": "Yield Curve",
+    "text": "The yield curve is a graphical representation of interest rates across different maturities for bonds of similar credit quality, typically government bonds. A normal (upward-sloping) yield curve indicates that longer-term bonds have higher yields than shorter-term bonds, reflecting expectations of economic growth and inflation. An inverted (downward-sloping) yield curve occurs when short-term rates exceed long-term rates, often signaling an impending recession. A flat yield curve suggests economic uncertainty. Three main theories explain yield curve shapes: Expectations Theory (forward rates reflect expected future spot rates), Liquidity Preference Theory (investors demand premium for longer maturities), and Market Segmentation Theory (supply and demand in each maturity segment determine rates).",
+    "topic": "Fixed Income",
+    "subtopic": "Term Structure",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_012",
+    "title": "Price-to-Earnings (P/E) Ratio",
+    "text": "The Price-to-Earnings (P/E) ratio is a valuation metric comparing a company's current share price to its earnings per share (EPS). The formula is: P/E = Market Price per Share / Earnings per Share. Trailing P/E uses historical earnings from the past 12 months, while Forward P/E uses projected future earnings. A high P/E may indicate that investors expect high growth, or that the stock is overvalued. A low P/E may suggest undervaluation or reflect company problems. P/E ratios should be compared within the same industry, as different sectors have different typical ranges. The P/E ratio is affected by growth expectations, risk, accounting policies, and the economic cycle.",
+    "topic": "Equity Investments",
+    "subtopic": "Valuation Ratios",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_013",
+    "title": "Dividend Discount Model (DDM)",
+    "text": "The Dividend Discount Model (DDM) values a stock based on the present value of its expected future dividends. The Gordon Growth Model, a simple DDM for constant dividend growth, is: Stock Value = D1 / (r - g), where D1 is next year's expected dividend, r is the required rate of return, and g is the constant dividend growth rate. The model requires that r is greater than g for a valid result. DDM is most appropriate for mature, dividend-paying companies with stable growth. Limitations include: many companies don't pay dividends, growth rates may not be constant, and small changes in r or g significantly affect valuation. Multi-stage DDM models handle companies with varying growth phases.",
+    "topic": "Equity Investments",
+    "subtopic": "Stock Valuation",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_014",
+    "title": "Free Cash Flow (FCF)",
+    "text": "Free Cash Flow (FCF) represents the cash a company generates after accounting for capital expenditures needed to maintain or expand its asset base. Free Cash Flow to Firm (FCFF) equals Operating Cash Flow minus Capital Expenditures, or FCFF equals EBIT times (1 minus Tax Rate) plus Depreciation minus Capital Expenditures minus Change in Working Capital. Free Cash Flow to Equity (FCFE) equals FCFF minus Interest times (1 minus Tax Rate) plus Net Borrowing. FCF is important because it shows cash available for distribution to all capital providers (for FCFF) or to equity holders (for FCFE). Unlike earnings, FCF is harder to manipulate with accounting choices. Negative FCF is not necessarily bad if the company is investing heavily for future growth.",
+    "topic": "Financial Reporting",
+    "subtopic": "Cash Flow Analysis",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_015",
+    "title": "Return on Equity (ROE)",
+    "text": "Return on Equity (ROE) measures a company's profitability relative to shareholders' equity. The formula is: ROE = Net Income / Average Shareholders' Equity. The DuPont Analysis breaks ROE into three components: ROE = Profit Margin × Asset Turnover × Financial Leverage, or ROE = (Net Income/Sales) × (Sales/Assets) × (Assets/Equity). This decomposition helps identify drivers of ROE: operational efficiency (profit margin), asset efficiency (turnover), or leverage. A high ROE is generally positive but could result from excessive debt. ROE should be compared across similar companies and tracked over time. Sustainable growth rate equals ROE multiplied by Retention Rate, where Retention Rate is 1 minus the Dividend Payout Ratio.",
+    "topic": "Financial Reporting",
+    "subtopic": "Profitability Ratios",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_016",
+    "title": "Balance Sheet",
+    "text": "The Balance Sheet, also called the Statement of Financial Position, presents a company's financial position at a specific point in time, showing what the company owns (assets), owes (liabilities), and the residual interest of owners (equity). The fundamental accounting equation is: Assets = Liabilities + Shareholders' Equity. Assets are classified as current (convertible to cash within one year) or non-current (long-term). Current assets include cash, accounts receivable, and inventory. Non-current assets include property, plant, equipment, and intangible assets. Liabilities are similarly classified as current or non-current. Shareholders' equity includes contributed capital and retained earnings. The balance sheet is used to assess liquidity, solvency, and financial flexibility.",
+    "topic": "Financial Reporting",
+    "subtopic": "Financial Statements",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_017",
+    "title": "Income Statement",
+    "text": "The Income Statement, also called the Profit and Loss Statement, reports a company's financial performance over a period, showing revenues, expenses, and resulting profit or loss. Key components include: Revenue (sales), Cost of Goods Sold (COGS), Gross Profit (Revenue minus COGS), Operating Expenses (SG&A, R&D), Operating Income (EBIT), Interest Expense, Income Tax Expense, and Net Income. Earnings Per Share (EPS) equals Net Income divided by Weighted Average Shares Outstanding. The income statement can be presented in single-step format (grouping all revenues and expenses) or multi-step format (showing intermediate subtotals like gross profit and operating income). Revenue recognition and expense matching are key accounting principles affecting the income statement.",
+    "topic": "Financial Reporting",
+    "subtopic": "Financial Statements",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_018",
+    "title": "Cash Flow Statement",
+    "text": "The Cash Flow Statement reports cash inflows and outflows during a period, classified into three activities. Operating Activities include cash from core business operations such as customer receipts, supplier payments, and employee salaries. Investing Activities include cash for long-term assets like purchasing equipment and selling investments. Financing Activities include cash from capital transactions such as issuing stock, paying dividends, borrowing or repaying debt. The statement can be prepared using the direct method (reporting actual cash flows) or indirect method (starting with net income and adjusting for non-cash items). Free Cash Flow equals Operating Cash Flow minus Capital Expenditures. The cash flow statement is crucial for assessing liquidity.",
+    "topic": "Financial Reporting",
+    "subtopic": "Financial Statements",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_019",
+    "title": "Current Ratio and Quick Ratio",
+    "text": "The Current Ratio measures a company's ability to pay short-term obligations with short-term assets. Current Ratio equals Current Assets divided by Current Liabilities. A ratio above 1.0 indicates current assets exceed current liabilities. The Quick Ratio, also called the Acid-Test Ratio, is more stringent, excluding inventory: Quick Ratio equals (Current Assets minus Inventory) divided by Current Liabilities. Inventory is excluded because it may not be quickly convertible to cash. Generally, a current ratio of 1.5 to 2.0 and quick ratio above 1.0 are considered healthy, but optimal levels vary by industry. Very high ratios may indicate inefficient use of assets. These liquidity ratios should be analyzed alongside cash flow analysis for a complete picture.",
+    "topic": "Financial Reporting",
+    "subtopic": "Liquidity Ratios",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_020",
+    "title": "Debt-to-Equity Ratio",
+    "text": "The Debt-to-Equity (D/E) Ratio measures a company's financial leverage by comparing total liabilities to shareholders' equity. The formula is: D/E equals Total Debt divided by Total Shareholders' Equity. A higher ratio indicates more leverage and potentially higher financial risk. Different industries have different typical D/E ratios; capital-intensive industries often have higher ratios. Related leverage ratios include: Debt-to-Assets equals Total Debt divided by Total Assets, and Interest Coverage Ratio equals EBIT divided by Interest Expense. The interest coverage ratio measures ability to meet interest obligations; a ratio below 1.5 is concerning. While leverage can amplify returns, excessive debt increases bankruptcy risk and financial distress costs.",
+    "topic": "Financial Reporting",
+    "subtopic": "Solvency Ratios",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_021",
+    "title": "EBITDA",
+    "text": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It measures operating performance by removing financing decisions (interest), tax jurisdictions (taxes), and accounting choices (depreciation and amortization). EBITDA equals Operating Income plus Depreciation plus Amortization, or EBITDA equals Net Income plus Interest plus Taxes plus Depreciation plus Amortization. EBITDA is often used as a proxy for operating cash flow and for valuation multiples like EV/EBITDA. However, EBITDA has limitations: it ignores capital expenditure requirements, working capital changes, and can be misleading for capital-intensive businesses. Critics argue EBITDA can mask poor financial health by excluding necessary expenses. It should be used alongside other metrics.",
+    "topic": "Financial Reporting",
+    "subtopic": "Profitability Metrics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_022",
+    "title": "Options Basics",
+    "text": "An option is a derivative contract giving the holder the right, but not the obligation, to buy or sell an underlying asset at a specified price (strike price) on or before a specified date (expiration). A Call Option gives the right to buy; a Put Option gives the right to sell. The option buyer pays a premium to the seller (writer). American options can be exercised any time before expiration; European options only at expiration. Call option payoff at expiration equals the maximum of zero or (Stock Price minus Strike Price). Put option payoff equals the maximum of zero or (Strike Price minus Stock Price). Options are used for speculation, hedging, and income generation through covered calls or protective puts.",
+    "topic": "Derivatives",
+    "subtopic": "Options",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_023",
+    "title": "Futures and Forwards",
+    "text": "Futures and forwards are contracts obligating parties to buy or sell an asset at a predetermined price on a future date. Futures are standardized, exchange-traded contracts with daily settlement (marking to market) and minimal counterparty risk due to the clearinghouse. Forwards are customized, over-the-counter (OTC) contracts with settlement at maturity and counterparty risk. The futures price for a non-dividend paying asset is: F = S × e^(rT), where S is spot price, r is risk-free rate, and T is time to maturity. For dividend-paying assets, subtract the present value of dividends. Futures are used for hedging (reducing price risk) and speculation (betting on price movements). Common underlying assets include commodities, currencies, interest rates, and stock indices.",
+    "topic": "Derivatives",
+    "subtopic": "Futures and Forwards",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_024",
+    "title": "Swaps",
+    "text": "A swap is a derivative contract in which two parties exchange cash flows based on a notional principal amount. Interest Rate Swaps are the most common, where one party pays a fixed rate and receives a floating rate (like LIBOR or SOFR), while the counterparty does the opposite. The party paying fixed benefits when rates rise; the party receiving fixed benefits when rates fall. Currency Swaps involve exchanging principal and interest in different currencies. Equity Swaps exchange returns on an equity index for a fixed or floating rate. Swaps are used for hedging interest rate or currency exposure, reducing borrowing costs through comparative advantage, and speculating on rate movements. Swap valuation involves calculating the present value of expected cash flows.",
+    "topic": "Derivatives",
+    "subtopic": "Swaps",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_025",
+    "title": "Beta",
+    "text": "Beta measures the systematic risk of a security or portfolio relative to the overall market. A beta of 1.0 means the security moves in line with the market. A beta greater than 1.0 indicates the security is more volatile than the market (aggressive stock). A beta less than 1.0 indicates lower volatility than the market (defensive stock). A negative beta means the security moves opposite to the market. Beta is calculated as: Beta = Covariance(Security Return, Market Return) / Variance(Market Return). In CAPM, beta determines the required return: higher beta means higher required return. Portfolio beta is the weighted average of individual asset betas. Beta only measures systematic (market) risk, not total risk.",
+    "topic": "Portfolio Management",
+    "subtopic": "Risk Measurement",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_026",
+    "title": "Diversification",
+    "text": "Diversification is an investment strategy that reduces portfolio risk by combining assets with low or negative correlations. The principle is that when one investment performs poorly, others may perform well, reducing overall volatility. Diversification reduces unsystematic (company-specific) risk but cannot eliminate systematic (market) risk. Portfolio standard deviation is less than the weighted average of individual standard deviations when correlation is less than 1. The formula for two-asset portfolio variance includes the correlation coefficient. Research suggests that holding 20-30 stocks captures most diversification benefits for equity portfolios. Diversification can occur across asset classes (stocks, bonds, real estate), geographies, sectors, and investment styles.",
+    "topic": "Portfolio Management",
+    "subtopic": "Portfolio Construction",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_027",
+    "title": "Efficient Market Hypothesis (EMH)",
+    "text": "The Efficient Market Hypothesis (EMH) states that asset prices fully reflect all available information, making it impossible to consistently achieve above-market returns through stock selection or market timing. EMH has three forms: Weak Form (prices reflect all historical price data, so technical analysis cannot work), Semi-Strong Form (prices reflect all public information, so fundamental analysis cannot work), and Strong Form (prices reflect all information including insider information). Implications include: active management cannot consistently beat passive indexing after costs, and prices adjust rapidly to new information. Critics point to market anomalies, behavioral biases, and the success of some investors like Warren Buffett as evidence against EMH.",
+    "topic": "Portfolio Management",
+    "subtopic": "Market Efficiency",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_028",
+    "title": "Modern Portfolio Theory (MPT)",
+    "text": "Modern Portfolio Theory (MPT), developed by Harry Markowitz, provides a framework for constructing portfolios that maximize expected return for a given level of risk. Key concepts include: investors are risk-averse and prefer higher returns for the same risk, portfolio risk depends on individual asset risks and their correlations, and diversification can reduce risk without sacrificing returns. The Efficient Frontier represents portfolios with the highest expected return for each level of risk. The optimal portfolio lies on the efficient frontier and depends on investor risk tolerance. When combined with a risk-free asset, the Capital Market Line (CML) shows the best risk-return tradeoff. MPT revolutionized investment management and remains fundamental to portfolio construction.",
+    "topic": "Portfolio Management",
+    "subtopic": "Portfolio Theory",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_029",
+    "title": "Inflation",
+    "text": "Inflation is the rate at which the general level of prices for goods and services rises, eroding purchasing power. It is typically measured by the Consumer Price Index (CPI) or Producer Price Index (PPI). Causes include: Demand-Pull Inflation (too much money chasing too few goods), Cost-Push Inflation (rising production costs), and Built-In Inflation (wage-price spiral). Central banks target low, stable inflation (typically 2%) through monetary policy. Hyperinflation (extremely high inflation) destroys economic stability. Deflation (falling prices) can lead to decreased spending and economic contraction. Real returns equal nominal returns minus inflation. Inflation affects bond values negatively and may benefit real assets like real estate and commodities.",
+    "topic": "Economics",
+    "subtopic": "Macroeconomics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_030",
+    "title": "Monetary Policy",
+    "text": "Monetary policy refers to actions by a central bank to influence money supply and interest rates to achieve economic objectives like price stability, full employment, and economic growth. Expansionary (loose) monetary policy increases money supply and lowers interest rates to stimulate economic activity. Contractionary (tight) monetary policy decreases money supply and raises rates to combat inflation. Tools include: Open Market Operations (buying/selling government securities), Discount Rate (rate charged to banks for borrowing), and Reserve Requirements (funds banks must hold). The Federal Reserve in the US, European Central Bank in Europe, and Bank of England in the UK are major central banks. Monetary policy affects asset prices, exchange rates, and economic growth.",
+    "topic": "Economics",
+    "subtopic": "Macroeconomics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_031",
+    "title": "Fiscal Policy",
+    "text": "Fiscal policy refers to government decisions on taxation and spending to influence the economy. Expansionary fiscal policy involves increasing government spending or cutting taxes to stimulate demand during recessions. Contractionary fiscal policy involves reducing spending or raising taxes to slow an overheating economy. The government budget deficit occurs when spending exceeds tax revenue; a surplus occurs when revenue exceeds spending. Automatic stabilizers (like unemployment benefits and progressive taxes) naturally counteract economic cycles. Fiscal multipliers measure the impact of government spending changes on GDP. Crowding out occurs when government borrowing raises interest rates and reduces private investment. Fiscal policy works alongside monetary policy to manage the economy.",
+    "topic": "Economics",
+    "subtopic": "Macroeconomics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_032",
+    "title": "Gross Domestic Product (GDP)",
+    "text": "Gross Domestic Product (GDP) measures the total monetary value of all goods and services produced within a country's borders in a specific period. It is the primary indicator of economic health. GDP can be calculated three ways: Expenditure Approach (GDP = C + I + G + NX, where C is consumption, I is investment, G is government spending, NX is net exports), Income Approach (sum of all incomes earned), and Production Approach (sum of value added at each production stage). Nominal GDP uses current prices; Real GDP adjusts for inflation, allowing comparison across time. GDP growth rate indicates economic expansion or contraction. GDP per capita (GDP divided by population) measures average economic output per person and is used to compare living standards.",
+    "topic": "Economics",
+    "subtopic": "Macroeconomics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_033",
+    "title": "Supply and Demand",
+    "text": "Supply and demand are fundamental economic concepts determining market prices and quantities. The Law of Demand states that as price increases, quantity demanded decreases (inverse relationship), holding other factors constant. The Law of Supply states that as price increases, quantity supplied increases (direct relationship). Market equilibrium occurs where supply and demand curves intersect, determining the market-clearing price and quantity. Shifts in demand can be caused by income changes, preferences, prices of related goods, and expectations. Shifts in supply can be caused by production costs, technology, and number of suppliers. Price elasticity measures responsiveness to price changes. Understanding supply and demand is essential for analyzing markets, pricing strategies, and policy effects.",
+    "topic": "Economics",
+    "subtopic": "Microeconomics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_034",
+    "title": "Exchange Rates",
+    "text": "An exchange rate is the price of one currency expressed in terms of another. A direct quote expresses foreign currency per unit of domestic currency; an indirect quote expresses domestic currency per unit of foreign currency. Appreciation means a currency strengthens (buys more foreign currency); depreciation means it weakens. Exchange rates are determined by supply and demand for currencies, influenced by interest rate differentials, inflation differentials, economic growth, and political stability. Purchasing Power Parity (PPP) theory suggests exchange rates should equalize prices across countries. Interest Rate Parity links interest rate differentials to forward exchange rates. Exchange rate movements affect international trade, investment returns, and corporate earnings for multinational companies.",
+    "topic": "Economics",
+    "subtopic": "International Finance",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_035",
+    "title": "CFA Code of Ethics",
+    "text": "The CFA Institute Code of Ethics requires members and candidates to: Act with integrity, competence, diligence, and respect; Place client interests above their own; Use reasonable care and independent professional judgment; Practice and encourage others to practice professionally; Promote the integrity and viability of capital markets; and Maintain and improve professional competence. The Standards of Professional Conduct cover: Professionalism, Integrity of Capital Markets, Duties to Clients, Duties to Employers, Investment Analysis and Recommendations, and Conflicts of Interest. Violations can result in sanctions including suspension or revocation of the CFA charter. Ethics is heavily tested on the CFA exam and is fundamental to maintaining trust in financial services.",
+    "topic": "Ethics",
+    "subtopic": "Code of Ethics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_036",
+    "title": "Fiduciary Duty",
+    "text": "Fiduciary duty is the legal and ethical obligation to act in the best interests of another party. Investment managers have fiduciary duties to their clients, requiring them to: Put client interests first, Act with prudence and care, Maintain loyalty and avoid conflicts of interest, Provide full disclosure of material facts, and Follow the prudent investor rule. Fiduciary duties apply to pension fund managers, trustees, investment advisors, and other financial professionals. Breaching fiduciary duty can result in legal liability and professional sanctions. The duty of loyalty requires avoiding or disclosing conflicts of interest. The duty of care requires thorough research and sound judgment in investment decisions. Fiduciary standards are higher than suitability standards applied to broker-dealers.",
+    "topic": "Ethics",
+    "subtopic": "Professional Standards",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_037",
+    "title": "Standard Deviation",
+    "text": "Standard deviation measures the dispersion of data points from the mean, representing total risk in finance. A higher standard deviation indicates greater volatility and risk. For a sample, standard deviation is calculated as: the square root of [Σ(xi - x̄)² / (n-1)], where xi is each observation, x̄ is the mean, and n is the number of observations. In investment analysis, annualized standard deviation of returns is a common risk measure. For normally distributed returns, approximately 68% fall within one standard deviation of the mean, 95% within two standard deviations, and 99.7% within three standard deviations. Portfolio standard deviation depends on individual asset volatilities and their correlations, not just weighted average volatilities.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_038",
+    "title": "Correlation and Covariance",
+    "text": "Covariance measures how two variables move together. Positive covariance means they tend to move in the same direction; negative covariance means opposite directions. Covariance formula: Cov(X,Y) = Σ[(Xi - X̄)(Yi - Ȳ)] / (n-1). Correlation standardizes covariance to a range of -1 to +1: Correlation = Cov(X,Y) / (σX × σY). A correlation of +1 indicates perfect positive relationship, -1 indicates perfect negative relationship, and 0 indicates no linear relationship. In portfolio management, low or negative correlations between assets reduce portfolio risk through diversification. Correlation does not imply causation. Correlation can change over time and may increase during market stress (correlation breakdown), reducing diversification benefits when most needed.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_039",
+    "title": "Probability Distributions",
+    "text": "A probability distribution describes the likelihood of different outcomes. The Normal Distribution (bell curve) is symmetric around the mean, with 68% of observations within one standard deviation, 95% within two, and 99.7% within three. It is fully described by mean and standard deviation. Many financial models assume normal distributions, though actual returns often exhibit fat tails (more extreme events than predicted). Skewness measures asymmetry: positive skew has a longer right tail, negative skew has a longer left tail. Kurtosis measures tail thickness: high kurtosis (leptokurtic) indicates fat tails with more extreme outcomes. The Lognormal Distribution is used for asset prices since prices cannot be negative. Understanding distributions is crucial for risk management and option pricing.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_040",
+    "title": "Hypothesis Testing",
+    "text": "Hypothesis testing is a statistical method for making decisions based on sample data. The Null Hypothesis (H0) represents the default assumption to be tested; the Alternative Hypothesis (Ha) is what we conclude if we reject the null. Steps include: State hypotheses, choose significance level (typically 5%), calculate test statistic, compare to critical value or p-value, and make a decision. Type I Error (false positive) occurs when rejecting a true null hypothesis; Type II Error (false negative) occurs when failing to reject a false null. Common tests include t-test (comparing means), F-test (comparing variances), and chi-square test. In finance, hypothesis testing is used to evaluate investment strategies, factor significance, and model validity.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistics",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_041",
+    "title": "Annuity",
+    "text": "An annuity is a series of equal cash flows occurring at regular intervals. An Ordinary Annuity has payments at the end of each period; an Annuity Due has payments at the beginning. Present Value of Ordinary Annuity = PMT × [(1 - (1+r)^(-n)) / r], where PMT is the payment, r is the interest rate per period, and n is the number of periods. Future Value of Ordinary Annuity = PMT × [((1+r)^n - 1) / r]. For Annuity Due, multiply the ordinary annuity formula by (1+r). Perpetuity is an annuity that continues forever: PV = PMT / r. Annuity calculations are fundamental to loan amortization, retirement planning, lease valuation, and bond pricing.",
+    "topic": "Quantitative Methods",
+    "subtopic": "Time Value of Money",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_042",
+    "title": "Yield to Maturity (YTM)",
+    "text": "Yield to Maturity (YTM) is the total return anticipated on a bond if held until maturity, expressed as an annual rate. YTM is the discount rate that equates the present value of all future cash flows (coupons and principal) to the current market price. It assumes all coupon payments are reinvested at the YTM rate. YTM calculation requires solving: Price = Σ[C/(1+YTM)^t] + F/(1+YTM)^n. When Price equals Par Value, YTM equals the Coupon Rate. When Price is above Par (premium), YTM is below Coupon Rate. When Price is below Par (discount), YTM is above Coupon Rate. YTM is the most commonly quoted bond yield and allows comparison across bonds with different coupons and maturities.",
+    "topic": "Fixed Income",
+    "subtopic": "Bond Yields",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_043",
+    "title": "Credit Risk",
+    "text": "Credit risk is the risk that a borrower will fail to meet their debt obligations, resulting in loss for the lender. Components include Default Risk (probability of default), Loss Given Default (amount lost if default occurs), and Exposure at Default (amount at risk). Credit ratings from agencies like Moody's, S&P, and Fitch assess creditworthiness: Investment Grade (BBB-/Baa3 and above) indicates lower risk; High Yield or Junk (below BBB-) indicates higher risk. Credit spreads are the yield difference between corporate bonds and risk-free government bonds, compensating for credit risk. Credit spreads widen during economic uncertainty and tighten during stable periods. Credit analysis examines financial ratios, industry conditions, and management quality.",
+    "topic": "Fixed Income",
+    "subtopic": "Credit Analysis",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_044",
+    "title": "Equity Risk Premium",
+    "text": "The Equity Risk Premium (ERP) is the excess return that investing in stocks provides over a risk-free rate, compensating investors for taking on the higher risk of equity investment. ERP equals Expected Market Return minus Risk-Free Rate. Historical ERP is calculated from past stock returns versus government bond returns; it has averaged approximately 4-6% in the US over the long term. Forward-looking ERP can be estimated from dividend discount models or surveys. ERP is a key input in CAPM for calculating cost of equity: Required Return = Risk-Free Rate + Beta × ERP. Higher ERP indicates greater compensation for equity risk. ERP varies across countries, time periods, and market conditions, typically rising during economic uncertainty.",
+    "topic": "Equity Investments",
+    "subtopic": "Equity Valuation",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_045",
+    "title": "Market Capitalization",
+    "text": "Market Capitalization (Market Cap) is the total market value of a company's outstanding shares. It is calculated as: Market Cap = Share Price × Number of Shares Outstanding. Market cap is used to classify companies: Large Cap (typically above $10 billion) are established, stable companies; Mid Cap ($2-10 billion) offer growth potential with moderate risk; Small Cap (below $2 billion) are younger companies with higher growth potential and risk. Market cap affects index inclusion and institutional investment mandates. Enterprise Value = Market Cap + Total Debt - Cash, representing the total value to acquire a company. Price-weighted indices weight by stock price; market-cap weighted indices weight by market capitalization, giving larger companies more influence.",
+    "topic": "Equity Investments",
+    "subtopic": "Equity Markets",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_046",
+    "title": "Working Capital Management",
+    "text": "Working Capital Management involves managing short-term assets and liabilities to ensure a company can meet its short-term obligations and fund ongoing operations. Working Capital = Current Assets - Current Liabilities. Key components include: Cash Management (maintaining optimal cash levels), Accounts Receivable Management (collecting payments efficiently), Inventory Management (balancing stock levels with costs), and Accounts Payable Management (optimizing payment timing). The Cash Conversion Cycle measures the time between paying for inventory and receiving cash from sales: CCC = Days Inventory Outstanding + Days Sales Outstanding - Days Payables Outstanding. Shorter cycles indicate more efficient working capital management. Too little working capital creates liquidity risk; too much ties up capital unproductively.",
+    "topic": "Corporate Finance",
+    "subtopic": "Working Capital",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_047",
+    "title": "Capital Structure",
+    "text": "Capital Structure refers to the mix of debt and equity financing used by a company. The Modigliani-Miller theorem states that in perfect markets without taxes, capital structure does not affect firm value. With taxes, debt provides a tax shield (interest is tax-deductible), making some debt beneficial. The Trade-off Theory suggests optimal capital structure balances tax benefits of debt against costs of financial distress. Pecking Order Theory suggests firms prefer internal financing, then debt, then equity due to information asymmetry. Higher leverage increases Return on Equity (ROE) but also increases financial risk. The optimal capital structure minimizes Weighted Average Cost of Capital (WACC) and maximizes firm value. Industries with stable cash flows typically support higher leverage.",
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_048",
+    "title": "Dividend Policy",
+    "text": "Dividend Policy determines how much of a company's earnings are distributed to shareholders versus retained for reinvestment. Dividend Payout Ratio = Dividends / Net Income. The Dividend Irrelevance Theory (Modigliani-Miller) states that in perfect markets, dividend policy does not affect firm value because investors can create homemade dividends by selling shares. However, in reality, dividends signal management confidence, reduce agency costs, and are preferred by some investors for tax or income reasons. Stable dividend policies (maintaining or gradually increasing dividends) are common. Stock dividends and stock splits increase shares without distributing cash. Share repurchases are an alternative to dividends, often more tax-efficient. Dividend policy should align with investment opportunities and investor preferences.",
+    "topic": "Corporate Finance",
+    "subtopic": "Dividend Policy",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_049",
+    "title": "Mergers and Acquisitions (M&A)",
+    "text": "Mergers and Acquisitions (M&A) involve combining companies or acquiring control. A Merger combines two companies into one; an Acquisition is one company purchasing another. Motivations include: Synergies (cost savings or revenue enhancement), Market Power, Diversification, Tax Benefits, and Management Hubris. Horizontal mergers combine competitors; Vertical mergers combine companies in the same supply chain; Conglomerate mergers combine unrelated businesses. Valuation methods include comparable company analysis, precedent transactions, and discounted cash flow. Payment can be cash, stock, or combination. Hostile takeovers occur against target management wishes; Friendly acquisitions have management support. M&A success depends on integration execution and realistic synergy expectations. Many acquisitions fail to create value due to overpayment or integration challenges.",
+    "topic": "Corporate Finance",
+    "subtopic": "Mergers and Acquisitions",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_050",
+    "title": "Enterprise Value (EV)",
+    "text": "Enterprise Value (EV) represents the total value of a company, including both equity and debt claims, minus cash. The formula is: EV = Market Capitalization + Total Debt - Cash and Cash Equivalents. EV reflects the theoretical takeover price because an acquirer would assume debt and receive cash. EV is used in valuation multiples like EV/EBITDA and EV/Sales, which are capital structure neutral unlike P/E ratios. EV/EBITDA is widely used for comparing companies regardless of leverage. A typical EV/EBITDA range is 6-12x depending on industry and growth. Lower multiples may indicate undervaluation; higher multiples suggest growth expectations or overvaluation. EV-based multiples allow better comparison across companies with different capital structures.",
+    "topic": "Equity Investments",
+    "subtopic": "Valuation",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_051",
+    "title": "Black-Scholes Option Pricing Model",
+    "text": "The Black-Scholes Model is a mathematical formula for pricing European-style options. For a call option: C = S × N(d1) - X × e^(-rT) × N(d2), where S is current stock price, X is strike price, r is risk-free rate, T is time to expiration, and N() is the cumulative standard normal distribution. The model inputs are: stock price, strike price, time to expiration, risk-free rate, and volatility. Key assumptions include: constant volatility, no dividends, efficient markets, and continuous trading. The model introduced the concept of risk-neutral pricing and dynamic hedging. Implied volatility is the volatility that makes the model price equal to market price. Despite limitations, Black-Scholes remains fundamental to options pricing and trading.",
+    "topic": "Derivatives",
+    "subtopic": "Option Pricing",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_052",
+    "title": "Greeks in Options",
+    "text": "The Greeks measure an option's sensitivity to various factors. Delta measures price sensitivity to underlying asset price changes; call deltas range from 0 to 1, put deltas from -1 to 0. Gamma measures the rate of change of delta. Theta measures time decay, typically negative (options lose value as expiration approaches). Vega measures sensitivity to volatility changes; higher volatility increases option values. Rho measures sensitivity to interest rate changes. Greeks are essential for risk management and hedging. Delta-neutral strategies eliminate directional risk. Gamma risk increases near expiration. Vega exposure is critical for volatility trading. Understanding Greeks helps traders manage position risks and construct hedged portfolios effectively.",
+    "topic": "Derivatives",
+    "subtopic": "Options Risk",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_053",
+    "title": "Hedge Funds",
+    "text": "Hedge funds are alternative investment vehicles using diverse strategies to generate returns, often with significant flexibility and leverage. Common strategies include: Long/Short Equity (buying undervalued and shorting overvalued stocks), Global Macro (trading based on macroeconomic trends), Event-Driven (profiting from corporate events like mergers), and Quantitative (using algorithms and models). Hedge funds typically charge 2% management fee and 20% performance fee (2 and 20). They are available only to accredited investors due to lighter regulation. Performance metrics include Sharpe ratio, Sortino ratio (downside risk only), and maximum drawdown. Hedge fund returns have low correlation with traditional assets, providing diversification benefits. Due diligence is critical given operational and strategy risks.",
+    "topic": "Alternative Investments",
+    "subtopic": "Hedge Funds",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_054",
+    "title": "Private Equity",
+    "text": "Private Equity (PE) involves investing in private companies or taking public companies private. Leveraged Buyouts (LBOs) use significant debt to acquire companies, aiming to improve operations and sell at profit. Venture Capital focuses on early-stage companies with high growth potential. Growth Equity invests in mature companies needing expansion capital. PE funds typically have 10-year terms with capital calls and distributions over time. Returns are measured by Internal Rate of Return (IRR) and Multiple on Invested Capital (MOIC). PE managers add value through operational improvements, strategic direction, and financial engineering. The J-curve describes early negative returns due to fees and investments before realizations. PE offers higher return potential but with illiquidity and higher risk.",
+    "topic": "Alternative Investments",
+    "subtopic": "Private Equity",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_055",
+    "title": "Real Estate Investment",
+    "text": "Real estate is a major alternative asset class offering income, appreciation, and inflation hedging. Direct investment involves owning physical property; Indirect investment includes Real Estate Investment Trusts (REITs) and real estate funds. REITs are publicly traded companies owning income-producing real estate, required to distribute 90% of taxable income as dividends. Property types include residential, commercial (office, retail), industrial, and hospitality. Valuation methods include: Income Approach (capitalizing Net Operating Income), Sales Comparison (comparable transactions), and Cost Approach (replacement cost). Cap Rate = NOI / Property Value. Real estate returns have moderate correlation with stocks and bonds, providing diversification. Risks include illiquidity, interest rate sensitivity, and local market conditions.",
+    "topic": "Alternative Investments",
+    "subtopic": "Real Estate",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_056",
+    "title": "Commodities",
+    "text": "Commodities are physical goods traded on exchanges, including energy (oil, natural gas), metals (gold, silver, copper), and agricultural products (wheat, corn, soybeans). Investment can be through physical ownership, futures contracts, commodity ETFs, or equity in commodity producers. Commodity returns come from three sources: Spot Return (price changes), Roll Return (from rolling futures contracts), and Collateral Return (interest on margin). Contango occurs when futures prices exceed spot prices, creating negative roll yield; Backwardation is the opposite, creating positive roll yield. Commodities provide inflation hedging and portfolio diversification due to low correlation with stocks and bonds. Factors affecting commodity prices include supply/demand, weather, geopolitics, and currency movements.",
+    "topic": "Alternative Investments",
+    "subtopic": "Commodities",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_057",
+    "title": "Asset Allocation",
+    "text": "Asset Allocation is the process of dividing investments among different asset categories (stocks, bonds, cash, alternatives) based on goals, risk tolerance, and time horizon. Strategic Asset Allocation establishes long-term target weights based on expected returns, risks, and correlations. Tactical Asset Allocation makes short-term adjustments to exploit market opportunities. The asset allocation decision is the primary determinant of portfolio risk and return, more important than individual security selection. Factors affecting allocation include: investment objectives, risk tolerance, time horizon, liquidity needs, and tax considerations. Younger investors typically hold more equities; those near retirement shift toward bonds. Regular rebalancing maintains target allocations as market values change.",
+    "topic": "Portfolio Management",
+    "subtopic": "Asset Allocation",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_058",
+    "title": "Risk Management",
+    "text": "Risk Management is the process of identifying, measuring, and managing financial risks. Major risk types include: Market Risk (losses from price movements), Credit Risk (counterparty default), Liquidity Risk (inability to trade without price impact), and Operational Risk (system or process failures). Value at Risk (VaR) estimates the maximum loss over a period at a given confidence level, such as a 5% chance of losing more than $1 million in one day. Stress Testing evaluates portfolio performance under extreme scenarios. Risk budgeting allocates risk across strategies or asset classes. Hedging uses derivatives or other instruments to offset specific risks. Effective risk management requires robust governance, clear policies, independent oversight, and continuous monitoring.",
+    "topic": "Portfolio Management",
+    "subtopic": "Risk Management",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_059",
+    "title": "Behavioral Finance",
+    "text": "Behavioral Finance studies how psychological biases affect financial decision-making, challenging the assumption of rational investors. Cognitive Biases include: Overconfidence (overestimating abilities), Anchoring (relying too heavily on initial information), Confirmation Bias (seeking information confirming existing beliefs), and Hindsight Bias (believing past events were predictable). Emotional Biases include: Loss Aversion (feeling losses more strongly than gains), Regret Aversion (avoiding decisions that might cause regret), and Herding (following the crowd). These biases lead to market inefficiencies and investor mistakes. Applications include understanding market bubbles, momentum effects, and the value premium. Awareness of biases helps investors make better decisions and financial advisors guide clients more effectively.",
+    "topic": "Portfolio Management",
+    "subtopic": "Behavioral Finance",
+    "level": "CFA Level 1"
+  },
+  {
+    "id": "cfa_060",
+    "title": "Global Investment Performance Standards (GIPS)",
+    "text": "Global Investment Performance Standards (GIPS) are ethical standards for calculating and presenting investment performance, created by CFA Institute. Key principles include: fair representation and full disclosure, presenting returns of composites (groups of portfolios with similar strategies), using time-weighted returns (eliminating impact of cash flows), and including all actual fee-paying discretionary portfolios. GIPS compliance requires firms to define the firm, document policies, maintain records, and present compliant presentations to prospective clients. Benefits include enhanced credibility, comparability across managers, and investor protection. Verification by independent third parties is recommended but not required. GIPS promotes trust in investment management and facilitates global capital allocation.",
+    "topic": "Ethics",
+    "subtopic": "Performance Standards",
+    "level": "CFA Level 1"
+  }
+]
